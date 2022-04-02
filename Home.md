@@ -20,7 +20,14 @@
 ## lua 相关
 
 * 基于 lua 5.4
-> `lua 5.4 与 lua 5.1 相比做了内存优化，另外使用了 _ENV 来表示环境域 `
+> lua 5.4 与 lua 5.1 相比做了内存优化，另外使用了 _ENV 来表示环境域 
+>
+> [lua 版本差异](https://zhuanlan.zhihu.com/p/96009862)
+>
+> [lua 版本性能比较](https://zhuanlan.zhihu.com/p/380401742)
+>
+> [lua 5.4 特性](https://zhuanlan.zhihu.com/p/137588708) 更优化的分代GC，更小的内存占用，更快的执行效率（提升40%），并提供了 close 变量 （变量超出作用域时，会调用变量的close元方法）
+
 
 * 支持 lua 标准库转成字节码
 
